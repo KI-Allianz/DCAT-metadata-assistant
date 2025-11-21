@@ -1,6 +1,11 @@
 # KIA Metadata Assistant
 
+<img width="50%" alt="Meta Data Chat" src="https://github.com/user-attachments/assets/93a56367-d2c5-4240-9cd0-53a3d10a18c9" />
+
+
 A FastAPI-based service that uses OpenAI's GPT-4o-mini to answer questions about JSON data. This assistant processes user queries and provides answers based on the provided JSON metadata.
+
+<img width="50%" alt="KIA Metadata Assistant Arch" src="https://github.com/user-attachments/assets/9df78811-87a1-4b40-bba9-ddd0056511dd" />
 
 ## Features
 
